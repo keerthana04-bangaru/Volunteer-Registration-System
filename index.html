@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Volunteer Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Volunteer Registration System</h1>
+</header>
+
+<div class="container">
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>Total Volunteers</h3>
+            <p id="totalVolunteers">0</p>
+        </div>
+
+    </div>
+
+    <div class="form-box">
+
+        <h2>Register Volunteer</h2>
+
+        <form id="volunteerForm">
+
+            <input
+                type="number"
+                id="id"
+                placeholder="Volunteer ID"
+                required>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required>
+
+            <input
+                type="number"
+                id="age"
+                placeholder="Age"
+                required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required>
+
+            <input
+                type="text"
+                id="phone"
+                placeholder="Phone Number"
+                required>
+
+            <input
+                type="text"
+                id="city"
+                placeholder="City / District"
+                required>
+
+            <button type="submit">
+                Register Volunteer
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="directory">
+
+        <h2>Registered Volunteers</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Volunteer">
+
+        <div id="volunteerCards"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
